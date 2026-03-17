@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.rendercv.com)",
+      "WebSearch",
+      "Bash(uv run rendercv render:*)",
+      "Bash(mkdir:*)"
+    ]
+  }
+}

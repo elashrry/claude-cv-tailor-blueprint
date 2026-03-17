@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.7/schema.json
+cv:
+  name: First Last
+  headline: Your Professional Title
+  location: City, Country
+  email: your@email.com
+  phone: "+1 555 000 0000"
+  website:
+  social_networks:
+    - network: LinkedIn
+      username: "your-linkedin-handle"
+    - network: GitHub
+      username: "your-github-handle"
+
+  sections:
+    summary:
+      - "[Tailored 2–3 sentence summary goes here — generated per role by /tailor]"
+
+    experience:
+      - company: Company Name
+        position: Job Title
+        location: City, Country
+        start_date: "YYYY-MM"
+        end_date: present
+        summary:
+        highlights:
+          - Accomplishment or responsibility bullet. Use numbers where possible.
+          - Another bullet.
+
+      - company: Previous Company
+        position: Previous Title
+        location: City, Country
+        start_date: "YYYY-MM"
+        end_date: "YYYY-MM"
+        summary:
+        highlights:
+          - Accomplishment or responsibility bullet.
+          - Another bullet.
+
+    education:
+      - institution: University Name
+        area: Field of Study
+        degree: Degree Type (e.g. MSc, BSc, PhD)
+        location: City, Country
+        start_date: "YYYY-MM"
+        end_date: "YYYY-MM"
+        summary:
+        highlights:
+
+    skills:
+      - label: Category (e.g. Programming Languages)
+        details: Skill 1, Skill 2, Skill 3
+      - label: Another Category
+        details: Tool A, Tool B, Tool C
+
+    projects:
+      - name: "[Project Name](https://link-to-project)"
+        date: "YYYY"
+        location:
+        summary: One sentence describing what the project is.
+        highlights:
+          - What you built or contributed.
+          - Impact or outcome.
+
+design:
+  theme: classic
+
+locale:
+  language: english
+
+settings:
+  current_date: today
+  render_command:
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_typst: false  # also disables pdf generation.
+    dont_generate_png: true
+  bold_keywords: []

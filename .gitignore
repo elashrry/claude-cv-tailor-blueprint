@@ -1,0 +1,17 @@
+# RenderCV output (when output_folder is not set per-application)
+rendercv_output/
+
+# uv
+.venv/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# tailor-from-clipboard temp file
+.pending-jd.md
